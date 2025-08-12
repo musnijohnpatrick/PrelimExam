@@ -1,0 +1,219 @@
+<!doctype html>
+
+<html lang="en">
+
+
+
+<head>
+
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <title>Students</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
+    integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+    crossorigin="anonymous"></script>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="students.html">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh3WRuGYDBpFUbZMH7se086UPCz_H6JfAPmA&s"
+          alt="DCT LOGo" width="30" height="24" class="d-inline-block align-text-top">
+        Group 6
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="students.html
+          ">Students</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="attendance.html">Attendance</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="form.html">Form</a>
+          </li>
+
+
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+</head>
+
+
+
+<body class="bg-light">
+
+  <div class="container my-5">
+    <div class="card shadow-lg">
+      <div class="card-body">
+        <h3 class="text-center mb-4">Add Student Form</h3>
+        <form class="was-validated" novalidate>
+
+          <div class="row">
+
+            <div class="col-md-3 text-center mb-4">
+
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqf7MJNlh6GfxfrjCep_dnXOBm0EwGc0X12A&s"
+                alt="Profile" class="rounded-circle mb-3 img-fluid">
+                        <input type="file" class="form-control" required>
+
+              <div class="invalid-feedback">Profile image is required</div>
+            </div>
+
+            <div class="col-md-9">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <label  class="form-label">Last Name</label>
+                  <input type="text" class="form-control is-invalid" placeholder="ex. Juan" required>
+                  <div class="invalid-feedback">
+                    Required
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <label class="form-label">First Name</label>
+                  <input type="text" class="form-control is-invalid" placeholder="ex. Dela Cruz" required>
+                  <div  class="invalid-feedback">
+                    Required
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <label class="form-label">Middle Name</label>
+                   <input type="text" class="form-control " placeholder="ex. Cruz" >
+                  <div class="valid-feedback">
+                   Optional
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <label class="form-label">Gender</label>
+                  <div>
+                    <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="radio" name="gender" value="Male" required>
+                      <abel class="form-check-label">Male</label>
+                    </div>
+
+                    <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="radio" name="gender" value="Female" required>
+                      <label class="form-check-label">Female</label>
+                    </div>
+                  </div>
+                </div>
+
+
+                <div class="col-md-4">
+                  <label class="form-label">Civil Status</label>
+                   <select class="form-select" required aria-label="select example">
+                    <option value="">Choose...</option>
+                    <option  value="1">Single</option>
+                    <option  value="2">Married</option>
+                    <option  value="3">Widowed</option>
+                  </select>
+                    <div class="invalid-feedback">Example invalid select feedback</div>
+                </div>
+
+
+                <div class="col-md-4">
+                  <label class="form-label">Date of Birth</label>
+                  <input type="date" class="form-control" required>
+                  <div class="invalid-feedback">Required</div>
+                </div>
+
+
+                <div class="col-md-4">
+                  <label class="form-label">Place of Birth</label>
+                  <input type="text" class="form-control" placeholder="ex. Tarlac City" required>
+                  <div class="invalid-feedback">Required</div>
+                </div>
+
+
+                <div class="col-md-4">
+                  <label class="form-label">Religion</label>
+                  <input type="text" class="form-control" placeholder="ex. Roman Catholic" required>
+                  <div class="invalid-feedback">Required</div>
+                </div>
+
+
+                <div class="col-md-4">
+                  <label class="form-label">Nationality</label>
+                  <input type="text" class="form-control" placeholder="ex. Filipino" required>
+                  <div class="invalid-feedback">Required</div>
+                </div>
+
+
+                <div class="col-md-4">
+                  <label class="form-label">Contact No.</label>
+                  <input type="text" class="form-control" placeholder="09XXXXXXXXX" pattern="09[0-9]{9}" required>
+                  <div class="invalid-feedback">Invalid pattern</div>
+                </div>
+
+                <div class="col-md-4">
+                  <label class="form-label">Email</label>
+                  <input type="email" class="form-control" placeholder="ex. juan@email.com" required>
+                  <div class="invalid-feedback">Required</div>
+                </div>
+
+                <div class="col-md-4">
+                  <label class="form-label">Street</label>
+                  <input type="text" class="form-control" placeholder="ex. 85th Subd." required>
+                  <div class="invalid-feedback">Required</div>
+                </div>
+
+                <div class="col-md-4">
+                  <label class="form-label">Barangay</label>
+                  <input type="text" class="form-control" placeholder="ex. Sto. Rosario" required>
+                  <div class="invalid-feedback">Required</div>
+                </div>
+
+                <div class="col-md-4">
+                  <label class="form-label">City</label>
+                  <input type="text" class="form-control" placeholder="ex. Capas" required>
+                  <div class="invalid-feedback">Required</div>
+                </div>
+
+                <div class="col-md-4">
+                  <label class="form-label">Province</label>
+                  <input type="text" class="form-control" placeholder="ex. Tarlac" required>
+                  <div class="invalid-feedback">Required</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-4">
+            <button type="submit" class="btn btn-success px-4">Add Student</button>
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+</body>
+
+</html>
